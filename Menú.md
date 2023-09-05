@@ -1,6 +1,0 @@
-* [Home]()
-* [Core]()
-* [Coi]()
-* [Seguridad]()
-* [Explotación]()
-* [Radio/Satélite]()
