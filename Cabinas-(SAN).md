@@ -1,0 +1,1 @@
+# Cabinas de almacenamiento
